@@ -3,8 +3,8 @@ export const categories = ["전체","빵", "차·커피", "에이드·스무디"
 
 // category는 위 categories 중 하나예요
 export const menus = [    
-    { id: 17, name: "식빵", category: "", price: 2500, emoji: "🍞", color: "#F5F5F4", desc: "든든한 식빵 이요." },
-    { id: 18, name: "바게트", category: "", price: 2500, emoji: "🥖", color: "#F5F5F4", desc: "프랑스식 바게트" },
+    { id: 17, name: "식빵", category: "빵", price: 2500, emoji: "🍞", color: "#F5F5F4", desc: "든든한 식빵 이요." },
+    { id: 18, name: "바게트", category: "빵", price: 2500, emoji: "🥖", color: "#F5F5F4", desc: "프랑스식 바게트" },
     { id: 19, name: "도넛", category: "디저트", price: 2500, emoji: "🍩", color: "#F5F5F4", desc: "달달한 초코 도넛" },
     { id: 19, name: "생일 케이크", category: "빵", price: 12500, emoji: "🎂", color: "#F5F5F4", desc: "생일을 위한 생크림 케이크" },    
     { id: 8, name: "크루아상", category: "빵", price: 3500, emoji: "🥐", color: "#FFEDD5", desc: "버터 향이 가득하고 겹겹이 바삭한 빵이에요." },
