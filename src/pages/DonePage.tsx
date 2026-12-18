@@ -19,7 +19,7 @@ const DonePage = () => {
         총 <strong> {count}</strong>개 {total.toLocaleString()}원
       </p>
       <p className="done-text">
-        음료가 준비되면 불러드릴께요.
+        메뉴가 준비되면 불러드릴께요.
         <br />
         잠시만 기다려 주세요.
       </p>

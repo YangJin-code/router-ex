@@ -9,7 +9,7 @@ const Header = ({cartCount}:HeaderProps) => {
     <header className='header'>
       <h1 className='logo'>
         <Link to="/">
-          ☕ 오늘의 카페
+          🍞🥐양진의 빵집🥛☕
         </Link>
       </h1>
       <nav className="nav">

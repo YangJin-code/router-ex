@@ -1,4 +1,4 @@
-export type Category= "커피"| "차·라테"| "에이드·스무디"| "디저트"
+export type Category= "빵"| "차·커피"| "에이드·스무디"| "디저트"
 
 export type Tab="전체" | Category
 
